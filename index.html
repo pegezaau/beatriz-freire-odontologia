@@ -37,6 +37,9 @@ header{position:sticky;top:0;z-index:60;background:rgba(18,14,34,.92);backdrop-f
 .brand .mono{width:42px;height:42px;border:1px solid var(--rose);border-radius:50%;display:flex;align-items:center;justify-content:center;font-family:'Cormorant Garamond',serif;font-size:1.15rem;color:var(--rose);flex:none}
 .brand b{font-family:'Cormorant Garamond',serif;font-weight:600;font-size:1.3rem;letter-spacing:.02em;display:block;line-height:1}
 .brand small{font-size:.62rem;letter-spacing:.24em;text-transform:uppercase;color:var(--rose-claro)}
+.brand-logo{height:48px;width:auto;flex:none}
+.arch-logo{width:min(330px,92%);margin:2px auto 14px}
+.foot-logo{height:54px;width:auto}
 nav.main{display:flex;gap:34px}
 nav.main a{color:#E9E2D6;font-size:.92rem;font-weight:400;letter-spacing:.04em}
 nav.main a:hover{color:var(--rose)}
@@ -82,7 +85,7 @@ nav.main a:hover{color:var(--rose)}
 .float-card b{display:block;font-size:.92rem;font-weight:600;line-height:1.25}
 .float-card small{color:var(--suave);font-size:.78rem}
 .fc1{left:-24px;bottom:-26px}
-.fc2{right:-26px;top:44px}
+.fc2{right:-26px;top:-28px}
 /* dor */
 .dor-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:26px}
 .dor-card{background:var(--branco);border:1px solid var(--linha);border-radius:20px;padding:36px 30px}
@@ -187,6 +190,8 @@ footer b{color:var(--marfim);font-family:'Cormorant Garamond',serif;font-size:1.
   form{padding:28px 22px}
   .float-card{position:static;margin-top:16px;max-width:none}
   .hero-visual{display:flex;flex-direction:column}
+  .brand-logo{height:40px}
+  .foot-logo{height:46px}
 }
 </style>
 </head>
@@ -195,8 +200,7 @@ footer b{color:var(--marfim);font-family:'Cormorant Garamond',serif;font-size:1.
 <header>
   <div class="wrap header-in">
     <a class="brand" href="#inicio">
-      <span class="mono">BF</span>
-      <span><b>Dra. Beatriz Freire</b><small>Odontologia e HOF</small></span>
+      <img class="brand-logo" src="logo-beatriz.png" alt="Clínica Dra. Beatriz Freire, Odontologia e Harmonização Orofacial">
     </a>
     <nav class="main">
       <a href="#frentes">Frentes</a>
@@ -242,9 +246,7 @@ footer b{color:var(--marfim);font-family:'Cormorant Garamond',serif;font-size:1.
     </div>
     <div class="hero-visual">
       <div class="arch">
-        <div class="mono">BF</div>
-        <h3>Clínica Dra. Beatriz Freire</h3>
-        <div class="arch-sub">Odontologia e Harmonização Orofacial</div>
+        <img class="arch-logo" src="logo-beatriz.png" alt="Clínica Dra. Beatriz Freire, Odontologia e Harmonização Orofacial">
         <ul>
           <li><svg viewBox="0 0 24 24" fill="none" stroke-width="1.5"><path d="M20 6L9 17l-5-5"/></svg>Clínica inaugurada em julho de 2026</li>
           <li><svg viewBox="0 0 24 24" fill="none" stroke-width="1.5"><path d="M20 6L9 17l-5-5"/></svg>Atendimento direto com a Dra. Beatriz</li>
@@ -513,7 +515,7 @@ footer b{color:var(--marfim);font-family:'Cormorant Garamond',serif;font-size:1.
 
 <footer>
   <div class="wrap footer-in">
-    <span><b>Dra. Beatriz Freire</b> · Odontologia e Harmonização Orofacial</span>
+    <span><img class="foot-logo" src="logo-beatriz.png" alt="Clínica Dra. Beatriz Freire, Odontologia e Harmonização Orofacial"></span>
     <span>Novo Oriente do Piauí/PI · Teresina · Valença do Piauí</span>
     <span>WhatsApp (89) 98105-6473</span>
   </div>
