@@ -1,0 +1,558 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Dra. Beatriz Freire | Harmonização Orofacial em Novo Oriente do Piauí/PI</title>
+<meta name="description" content="Clínica Dra. Beatriz Freire em Novo Oriente do Piauí/PI. Harmonização orofacial e botox com avaliação facial personalizada. Agenda de dezembro aberta.">
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --noite:#1B1730; --noite2:#120E22; --noite3:#262040;
+  --rose:#D9A08C; --rose-claro:#EFD3C3; --rose-vivo:#BE8266;
+  --marfim:#FAF6F0; --creme:#F3EBE1; --branco:#FFFDF9;
+  --tinta:#2B2438; --suave:#6F6479; --linha:#E4D8CC;
+  --sombra:0 24px 60px rgba(27,23,48,.16);
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{font-family:'Jost',sans-serif;color:var(--tinta);background:var(--marfim);font-weight:300;line-height:1.6;overflow-x:hidden}
+img{max-width:100%;display:block}
+a{text-decoration:none;color:inherit}
+.wrap{max-width:1180px;margin:0 auto;padding:0 24px}
+h1,h2,h3,.serif{font-family:'Cormorant Garamond',serif}
+h2{font-size:clamp(2rem,4.4vw,3.1rem);font-weight:600;line-height:1.12;color:var(--noite)}
+h2 em,h1 em{font-style:italic;color:var(--rose-vivo)}
+.eyebrow{letter-spacing:.28em;text-transform:uppercase;font-size:.72rem;font-weight:500;color:var(--rose-vivo)}
+.sec{padding:104px 0}
+.sec-head{max-width:640px;margin-bottom:52px}
+.sec-head p{color:var(--suave);margin-top:14px;font-size:1.05rem}
+/* header */
+header{position:sticky;top:0;z-index:60;background:rgba(18,14,34,.92);backdrop-filter:blur(10px);border-bottom:1px solid rgba(217,160,140,.22)}
+.header-in{display:flex;align-items:center;justify-content:space-between;height:72px}
+.brand{display:flex;align-items:center;gap:12px;color:var(--marfim)}
+.brand .mono{width:42px;height:42px;border:1px solid var(--rose);border-radius:50%;display:flex;align-items:center;justify-content:center;font-family:'Cormorant Garamond',serif;font-size:1.15rem;color:var(--rose);flex:none}
+.brand b{font-family:'Cormorant Garamond',serif;font-weight:600;font-size:1.3rem;letter-spacing:.02em;display:block;line-height:1}
+.brand small{font-size:.62rem;letter-spacing:.24em;text-transform:uppercase;color:var(--rose-claro)}
+nav.main{display:flex;gap:34px}
+nav.main a{color:#E9E2D6;font-size:.92rem;font-weight:400;letter-spacing:.04em}
+nav.main a:hover{color:var(--rose)}
+.btn{display:inline-flex;align-items:center;gap:10px;background:var(--rose);color:var(--noite2);font-weight:500;padding:14px 28px;border-radius:999px;font-size:.98rem;transition:.25s;border:1px solid var(--rose)}
+.btn:hover{background:var(--rose-claro);transform:translateY(-2px)}
+.btn svg{width:19px;height:19px;flex:none}
+.btn.ghost{background:transparent;color:var(--marfim);border-color:rgba(250,246,240,.4)}
+.btn.ghost:hover{border-color:var(--rose);color:var(--rose)}
+.btn.dark{background:var(--noite);color:var(--marfim);border-color:var(--noite)}
+.btn.dark:hover{background:var(--noite3)}
+.header-cta{padding:10px 22px;font-size:.9rem}
+.burger{display:none;background:none;border:0;cursor:pointer;width:44px;height:44px;position:relative;z-index:70}
+.burger span{display:block;width:24px;height:2px;background:var(--marfim);margin:5px auto;transition:.3s}
+.burger.open span:nth-child(1){transform:translateY(7px) rotate(45deg)}
+.burger.open span:nth-child(2){opacity:0}
+.burger.open span:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
+.mobile-menu{display:none;background:var(--noite2);padding:10px 24px 22px;flex-direction:column;gap:4px}
+.mobile-menu a{color:var(--marfim);padding:10px 0;border-bottom:1px solid rgba(250,246,240,.08);font-size:1rem}
+.mobile-menu.show{display:flex}
+/* hero */
+.hero{background:linear-gradient(160deg,var(--noite) 0%,var(--noite2) 78%);color:var(--marfim);position:relative;overflow:hidden}
+.hero::after{content:"";position:absolute;right:-180px;top:-180px;width:560px;height:560px;border-radius:50%;background:radial-gradient(circle,rgba(217,160,140,.20),transparent 65%)}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:64px;align-items:center;padding:96px 0 110px;position:relative;z-index:2}
+.hero h1{font-size:clamp(2.6rem,5.6vw,4.3rem);font-weight:600;line-height:1.05;margin:20px 0 18px}
+.hero h1 em{color:var(--rose)}
+.hero .sub{font-weight:500;font-size:1.22rem;color:#F1E8DA;max-width:520px}
+.hero .light{color:#CFC6D8;max-width:500px;margin-top:12px;font-size:1.03rem}
+.hero-ctas{display:flex;gap:16px;flex-wrap:wrap;margin-top:34px;align-items:center}
+.micro{font-size:.85rem;color:#A99DB8}
+.pills{display:flex;gap:10px;flex-wrap:wrap;margin-top:38px}
+.pill{border:1px solid rgba(217,160,140,.45);color:var(--rose-claro);border-radius:999px;padding:8px 16px;font-size:.83rem;letter-spacing:.05em;display:inline-flex;gap:8px;align-items:center}
+.pill i{width:6px;height:6px;border-radius:50%;background:var(--rose);display:inline-block}
+.hero-visual{position:relative}
+.arch{border-radius:999px 999px 22px 22px;background:linear-gradient(170deg,var(--noite3),var(--noite2));border:1px solid rgba(217,160,140,.35);padding:52px 40px 44px;text-align:center;box-shadow:var(--sombra)}
+.arch .mono{width:86px;height:86px;margin:0 auto 20px;border:1px solid var(--rose);border-radius:50%;display:flex;align-items:center;justify-content:center;font-family:'Cormorant Garamond',serif;font-size:2.2rem;color:var(--rose)}
+.arch h3{font-size:1.9rem;font-weight:600;color:var(--marfim);line-height:1.15}
+.arch .arch-sub{color:var(--rose-claro);letter-spacing:.22em;text-transform:uppercase;font-size:.66rem;margin-top:8px}
+.arch ul{list-style:none;margin-top:28px;text-align:left}
+.arch ul li{padding:13px 4px;border-top:1px solid rgba(250,246,240,.10);color:#E7DECF;font-size:.98rem;display:flex;gap:12px;align-items:flex-start}
+.arch ul li svg{width:18px;height:18px;stroke:var(--rose);flex:none;margin-top:3px}
+.float-card{position:absolute;background:var(--branco);color:var(--tinta);border-radius:16px;box-shadow:0 18px 44px rgba(10,6,24,.35);padding:14px 18px;display:flex;gap:12px;align-items:center;max-width:250px}
+.float-card svg{width:26px;height:26px;stroke:var(--rose-vivo);flex:none}
+.float-card b{display:block;font-size:.92rem;font-weight:600;line-height:1.25}
+.float-card small{color:var(--suave);font-size:.78rem}
+.fc1{left:-24px;bottom:-26px}
+.fc2{right:-26px;top:44px}
+/* dor */
+.dor-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:26px}
+.dor-card{background:var(--branco);border:1px solid var(--linha);border-radius:20px;padding:36px 30px}
+.dor-card svg{width:34px;height:34px;stroke:var(--rose-vivo);margin-bottom:18px}
+.dor-card h3{font-size:1.45rem;font-weight:600;color:var(--noite);margin-bottom:10px}
+.dor-card p{color:var(--suave);font-size:.99rem}
+/* frentes */
+.frentes{background:var(--noite);color:var(--marfim)}
+.frentes h2{color:var(--marfim)}
+.frentes .sec-head p{color:#BDB2C9}
+.frente{display:grid;grid-template-columns:84px 1fr auto;gap:26px;align-items:center;padding:30px 10px;border-top:1px solid rgba(250,246,240,.12)}
+.frente:last-child{border-bottom:1px solid rgba(250,246,240,.12)}
+.frente .num{font-family:'Cormorant Garamond',serif;font-size:2rem;color:var(--rose);font-style:italic}
+.frente h3{font-size:1.65rem;font-weight:600}
+.frente p{color:#C9BFD4;max-width:640px;font-size:.99rem;margin-top:4px}
+.frente .tag{border:1px solid rgba(217,160,140,.5);color:var(--rose-claro);font-size:.72rem;letter-spacing:.18em;text-transform:uppercase;padding:7px 14px;border-radius:999px;white-space:nowrap}
+.frente.destaque{background:linear-gradient(120deg,rgba(217,160,140,.14),rgba(217,160,140,.03));border:1px solid rgba(217,160,140,.4);border-radius:20px;padding:36px 26px;margin-bottom:8px}
+.frente.destaque h3{font-size:1.95rem}
+/* agenda */
+.agenda{background:linear-gradient(130deg,var(--rose-claro),var(--creme))}
+.agenda-box{display:grid;grid-template-columns:1.2fr .8fr;gap:48px;align-items:center}
+.agenda h2{color:var(--noite)}
+.agenda p{color:#5C4A3E;margin-top:14px;font-size:1.06rem;max-width:560px}
+.agenda-card{background:var(--branco);border-radius:20px;padding:34px;box-shadow:0 18px 44px rgba(120,80,55,.14)}
+.agenda-card h3{font-size:1.5rem;color:var(--noite);margin-bottom:14px}
+.agenda-card ul{list-style:none}
+.agenda-card li{padding:11px 0;border-top:1px solid var(--linha);display:flex;gap:12px;font-size:.99rem}
+.agenda-card li:first-child{border-top:0}
+.agenda-card svg{width:19px;height:19px;stroke:var(--rose-vivo);flex:none;margin-top:3px}
+/* sobre */
+.sobre-grid{display:grid;grid-template-columns:.92fr 1.08fr;gap:70px;align-items:center}
+.sobre-visual{position:relative}
+.sobre-photo{border-radius:999px 999px 22px 22px;overflow:hidden;border:6px solid var(--branco);box-shadow:var(--sombra);aspect-ratio:4/5}
+.sobre-photo img{width:100%;height:100%;object-fit:cover}
+.sobre-panel{margin-top:-46px;margin-left:26px;margin-right:26px;position:relative;background:var(--noite);color:var(--marfim);border-radius:18px;padding:24px 28px;display:flex;justify-content:space-between;gap:16px;box-shadow:var(--sombra)}
+.sobre-panel b{font-family:'Cormorant Garamond',serif;font-size:1.25rem;display:block;line-height:1.2}
+.sobre-panel small{color:var(--rose-claro);font-size:.8rem;letter-spacing:.06em}
+.sobre-txt p{color:var(--suave);margin-top:16px;font-size:1.04rem}
+.sobre-txt p b{color:var(--tinta);font-weight:500}
+.chips{display:flex;gap:10px;flex-wrap:wrap;margin-top:26px}
+.chip{background:var(--creme);border:1px solid var(--linha);border-radius:999px;padding:9px 18px;font-size:.88rem;font-weight:400}
+/* diferenciais */
+.dif{background:var(--creme)}
+.dif-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:24px}
+.dif-card{background:var(--branco);border-radius:18px;padding:30px 26px;border:1px solid var(--linha)}
+.dif-card svg{width:30px;height:30px;stroke:var(--rose-vivo);margin-bottom:14px}
+.dif-card h3{font-size:1.3rem;font-weight:600;color:var(--noite);margin-bottom:8px}
+.dif-card p{color:var(--suave);font-size:.95rem}
+/* passos */
+.passos-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:24px;counter-reset:passo}
+.passo{padding:30px 6px;border-top:2px solid var(--rose)}
+.passo .n{font-family:'Cormorant Garamond',serif;font-style:italic;font-size:2.1rem;color:var(--rose-vivo)}
+.passo h3{font-size:1.35rem;font-weight:600;color:var(--noite);margin:8px 0}
+.passo p{color:var(--suave);font-size:.96rem}
+/* faq */
+.faq{background:var(--branco)}
+.faq-list{max-width:820px}
+details{border-top:1px solid var(--linha);padding:6px 0}
+details:last-child{border-bottom:1px solid var(--linha)}
+summary{cursor:pointer;font-family:'Cormorant Garamond',serif;font-size:1.4rem;font-weight:600;color:var(--noite);padding:18px 34px 18px 0;list-style:none;position:relative}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";position:absolute;right:4px;top:14px;font-size:1.7rem;color:var(--rose-vivo);font-family:'Jost',sans-serif;font-weight:300}
+details[open ] summary::after{content:"−"}
+details p{color:var(--suave);padding:0 34px 22px 0;font-size:1rem;max-width:720px}
+/* contato */
+.contato{background:linear-gradient(160deg,var(--noite),var(--noite2));color:var(--marfim)}
+.contato h2{color:var(--marfim)}
+.contato-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:64px}
+.contato-info p{color:#C9BFD4;margin-top:14px}
+.info-item{display:flex;gap:16px;margin-top:28px;align-items:flex-start}
+.info-item svg{width:24px;height:24px;stroke:var(--rose);flex:none;margin-top:2px}
+.info-item b{display:block;font-weight:500;color:var(--marfim)}
+.info-item span{color:#C9BFD4;font-size:.96rem}
+form{background:var(--branco);border-radius:22px;padding:38px;color:var(--tinta);box-shadow:var(--sombra)}
+form h3{font-size:1.6rem;color:var(--noite);margin-bottom:6px}
+form p{color:var(--suave);font-size:.94rem;margin-bottom:22px}
+label{display:block;font-size:.85rem;font-weight:500;letter-spacing:.04em;margin:16px 0 7px}
+input,select,textarea{width:100%;border:1px solid var(--linha);border-radius:12px;padding:13px 15px;font-family:'Jost',sans-serif;font-size:1rem;font-weight:300;background:var(--marfim);color:var(--tinta)}
+input:focus,select:focus,textarea:focus{outline:2px solid var(--rose);border-color:transparent}
+textarea{resize:vertical;min-height:96px}
+form .btn{width:100%;justify-content:center;margin-top:24px;background:#22a55b;border-color:#22a55b;color:#fff}
+form .btn:hover{background:#1d8f4e}
+footer{background:var(--noite2);color:#A99DB8;padding:38px 0;font-size:.92rem}
+.footer-in{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;align-items:center}
+footer b{color:var(--marfim);font-family:'Cormorant Garamond',serif;font-size:1.2rem}
+.wa-float{position:fixed;right:22px;bottom:22px;width:60px;height:60px;border-radius:50%;background:#25D366;display:flex;align-items:center;justify-content:center;box-shadow:0 12px 30px rgba(0,0,0,.3);z-index:80}
+.wa-float svg{width:30px;height:30px;fill:#fff}
+@media(max-width:980px){
+  nav.main{display:none}
+  .burger{display:block}
+  .header-cta{display:none}
+  .hero-grid,.sobre-grid,.contato-grid,.agenda-box{grid-template-columns:1fr;gap:48px}
+  .dor-grid,.dif-grid,.passos-grid{grid-template-columns:1fr 1fr}
+  .fc1{left:0}.fc2{right:0}
+  .frente{grid-template-columns:52px 1fr}
+  .frente .tag{display:none}
+}
+@media(max-width:560px){
+  .sec{padding:72px 0}
+  .dor-grid,.dif-grid,.passos-grid{grid-template-columns:1fr}
+  .hero-grid{padding:64px 0 84px}
+  form{padding:28px 22px}
+  .float-card{position:static;margin-top:16px;max-width:none}
+  .hero-visual{display:flex;flex-direction:column}
+}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap header-in">
+    <a class="brand" href="#inicio">
+      <span class="mono">BF</span>
+      <span><b>Dra. Beatriz Freire</b><small>Odontologia e HOF</small></span>
+    </a>
+    <nav class="main">
+      <a href="#frentes">Frentes</a>
+      <a href="#sobre">Sobre</a>
+      <a href="#como-funciona">Como funciona</a>
+      <a href="#faq">Dúvidas</a>
+      <a href="#contato">Contato</a>
+    </nav>
+    <a class="btn header-cta" href="https://wa.me/5589981056473?text=Ol%C3%A1!%20Quero%20agendar%20uma%20avalia%C3%A7%C3%A3o%20com%20a%20Dra.%20Beatriz%20Freire." target="_blank" rel="noopener">
+      <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38a9.9 9.9 0 0 0 4.74 1.21h.01c5.46 0 9.9-4.45 9.9-9.91A9.86 9.86 0 0 0 12.04 2m0 18.13h-.01a8.2 8.2 0 0 1-4.19-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.2 8.2 0 0 1-1.26-4.38c0-4.54 3.7-8.24 8.25-8.24a8.2 8.2 0 0 1 8.24 8.25c0 4.54-3.7 8.23-8.24 8.23m4.52-6.16c-.25-.13-1.47-.72-1.69-.81-.22-.08-.37-.12-.53.13-.16.24-.62.8-.76.97-.14.16-.28.18-.53.06-.25-.13-1.05-.38-1.99-1.23-.74-.66-1.23-1.47-1.38-1.72-.14-.25-.01-.38.11-.51.11-.11.25-.29.37-.43.12-.15.16-.25.25-.41.08-.17.04-.31-.02-.43-.06-.13-.53-1.28-.74-1.69-.2-.48-.4-.42-.56-.43h-.48c-.17 0-.43.06-.66.31-.22.25-.86.85-.86 2.07 0 1.22.89 2.4 1.02 2.56.12.17 1.75 2.67 4.25 3.75.59.26 1.06.41 1.42.52.6.19 1.14.16 1.57.1.48-.07 1.47-.6 1.8-1.2.33-.6.33-1.12.23-1.22-.1-.11-.23-.17-.48-.29"/></svg>
+      Agendar
+    </a>
+    <button class="burger" id="burger" aria-label="Abrir menu" aria-expanded="false"><span></span><span></span><span></span></button>
+  </div>
+  <div class="mobile-menu" id="mobileMenu">
+    <a href="#frentes">Frentes</a>
+    <a href="#sobre">Sobre</a>
+    <a href="#como-funciona">Como funciona</a>
+    <a href="#faq">Dúvidas</a>
+    <a href="#contato">Contato</a>
+  </div>
+</header>
+
+<section class="hero" id="inicio">
+  <div class="wrap hero-grid">
+    <div>
+      <span class="eyebrow">Odontologia e Harmonização Orofacial · Novo Oriente do Piauí</span>
+      <h1>Realce a sua beleza com <em>naturalidade</em></h1>
+      <p class="sub">Harmonização orofacial e botox com avaliação individual, na clínica nova de Novo Oriente do Piauí.</p>
+      <p class="light">Cada rosto é único. Antes de qualquer procedimento, a Dra. Beatriz avalia as suas proporções, ouve o que você espera e desenha um plano pensado só para você.</p>
+      <div class="hero-ctas">
+        <a class="btn" href="https://wa.me/5589981056473?text=Ol%C3%A1!%20Quero%20agendar%20uma%20avalia%C3%A7%C3%A3o%20com%20a%20Dra.%20Beatriz%20Freire." target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38a9.9 9.9 0 0 0 4.74 1.21h.01c5.46 0 9.9-4.45 9.9-9.91A9.86 9.86 0 0 0 12.04 2m0 18.13h-.01a8.2 8.2 0 0 1-4.19-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.2 8.2 0 0 1-1.26-4.38c0-4.54 3.7-8.24 8.25-8.24a8.2 8.2 0 0 1 8.24 8.25c0 4.54-3.7 8.23-8.24 8.23m4.52-6.16c-.25-.13-1.47-.72-1.69-.81-.22-.08-.37-.12-.53.13-.16.24-.62.8-.76.97-.14.16-.28.18-.53.06-.25-.13-1.05-.38-1.99-1.23-.74-.66-1.23-1.47-1.38-1.72-.14-.25-.01-.38.11-.51.11-.11.25-.29.37-.43.12-.15.16-.25.25-.41.08-.17.04-.31-.02-.43-.06-.13-.53-1.28-.74-1.69-.2-.48-.4-.42-.56-.43h-.48c-.17 0-.43.06-.66.31-.22.25-.86.85-.86 2.07 0 1.22.89 2.4 1.02 2.56.12.17 1.75 2.67 4.25 3.75.59.26 1.06.41 1.42.52.6.19 1.14.16 1.57.1.48-.07 1.47-.6 1.8-1.2.33-.6.33-1.12.23-1.22-.1-.11-.23-.17-.48-.29"/></svg>
+          Agendar pelo WhatsApp
+        </a>
+        <span class="micro">Atendimento direto da clínica.<br>Sem compromisso.</span>
+      </div>
+      <div class="pills">
+        <span class="pill"><i></i>Harmonização Orofacial</span>
+        <span class="pill"><i></i>Novo Oriente do Piauí</span>
+        <span class="pill"><i></i>Agenda de dezembro aberta</span>
+      </div>
+    </div>
+    <div class="hero-visual">
+      <div class="arch">
+        <div class="mono">BF</div>
+        <h3>Clínica Dra. Beatriz Freire</h3>
+        <div class="arch-sub">Odontologia e Harmonização Orofacial</div>
+        <ul>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke-width="1.5"><path d="M20 6L9 17l-5-5"/></svg>Clínica inaugurada em julho de 2026</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke-width="1.5"><path d="M20 6L9 17l-5-5"/></svg>Atendimento direto com a Dra. Beatriz</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke-width="1.5"><path d="M20 6L9 17l-5-5"/></svg>Novo Oriente, Teresina e Valença do Piauí</li>
+        </ul>
+      </div>
+      <div class="float-card fc1">
+        <svg viewBox="0 0 24 24" fill="none" stroke-width="1.5"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></svg>
+        <span><b>Agenda de dezembro aberta</b><small>Horários reduzidos até 15/12</small></span>
+      </div>
+      <div class="float-card fc2">
+        <svg viewBox="0 0 24 24" fill="none" stroke-width="1.5"><path d="M3 21h18M5 21V7l7-4 7 4v14M9 21v-6h6v6"/></svg>
+        <span><b>Clínica própria e nova</b><small>Inaugurada em 2026</small></span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sec">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow">Antes de tudo, escuta</span>
+      <h2>Quando o espelho já não mostra <em>quem você é</em></h2>
+      <p>Pequenos incômodos no rosto pesam mais do que parecem. O primeiro passo não é o procedimento: é uma conversa honesta sobre o que você sente.</p>
+    </div>
+    <div class="dor-grid">
+      <div class="dor-card">
+        <svg viewBox="0 0 24 24" fill="none" stroke-width="1.4"><circle cx="12" cy="12" r="9"/><path d="M8.5 14.5c1 1.2 2.2 1.8 3.5 1.8s2.5-.6 3.5-1.8M9 9.5h.01M15 9.5h.01" stroke-linecap="round"/></svg>
+        <h3>Traços que incomodam</h3>
+        <p>Linhas de expressão, perda de volume ou pequenas assimetrias podem mudar a forma como você se vê, mesmo sem mudar quem você é.</p>
+      </div>
+      <div class="dor-card">
+        <svg viewBox="0 0 24 24" fill="none" stroke-width="1.4"><path d="M12 3l7 3v5c0 4.6-3 8.4-7 10-4-1.6-7-5.4-7-10V6l7-3z"/><path d="M9 12l2 2 4-4" stroke-linecap="round"/></svg>
+        <h3>Medo de ficar artificial</h3>
+        <p>É comum adiar o cuidado por receio de um resultado exagerado. A avaliação existe justamente para alinhar expectativa e possibilidade real.</p>
+      </div>
+      <div class="dor-card">
+        <svg viewBox="0 0 24 24" fill="none" stroke-width="1.4"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 3" stroke-linecap="round"/></svg>
+        <h3>Falta de um plano seu</h3>
+        <p>Procedimento isolado, sem estudo do rosto, raramente entrega harmonia. O cuidado de verdade começa por um plano individual.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sec frentes" id="frentes">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow">Frentes de atendimento</span>
+      <h2>Cuidado facial com <em>plano</em>, não com pressa</h2>
+      <p>Cinco frentes que se completam, sempre a partir da avaliação do seu rosto.</p>
+    </div>
+    <div class="frente destaque">
+      <span class="num">01</span>
+      <div>
+        <h3>Harmonização Orofacial</h3>
+        <p>Estudo das proporções do rosto para equilibrar os traços com naturalidade, respeitando a sua identidade e a sua expressão.</p>
+      </div>
+      <span class="tag">Frente principal</span>
+    </div>
+    <div class="frente">
+      <span class="num">02</span>
+      <div>
+        <h3>Botox</h3>
+        <p>Aplicação para suavizar linhas de expressão, sempre a partir da avaliação das suas proporções e do seu jeito de se expressar.</p>
+      </div>
+      <span class="tag">HOF</span>
+    </div>
+    <div class="frente">
+      <span class="num">03</span>
+      <div>
+        <h3>Avaliação facial personalizada</h3>
+        <p>Primeira conversa e análise completa do rosto, para entender o que faz sentido para você antes de qualquer decisão.</p>
+      </div>
+      <span class="tag">Primeiro passo</span>
+    </div>
+    <div class="frente">
+      <span class="num">04</span>
+      <div>
+        <h3>Acompanhamento pós-procedimento</h3>
+        <p>Retorno e acompanhamento próximos depois do procedimento, para você se sentir segura em cada etapa do cuidado.</p>
+      </div>
+      <span class="tag">Cuidado contínuo</span>
+    </div>
+    <div class="frente">
+      <span class="num">05</span>
+      <div>
+        <h3>Agendamento pelo WhatsApp</h3>
+        <p>Marque a sua avaliação pelo WhatsApp, com atendimento direto da clínica e horários organizados para a sua rotina.</p>
+      </div>
+      <span class="tag">Direto com a clínica</span>
+    </div>
+  </div>
+</section>
+
+<section class="sec agenda">
+  <div class="wrap agenda-box">
+    <div>
+      <span class="eyebrow">Momento da clínica</span>
+      <h2>Agenda de dezembro <em>aberta</em></h2>
+      <p>A clínica está com a agenda de dezembro aberta para avaliações e procedimentos. Até 15 de dezembro, a agenda funciona em ritmo reduzido, por isso vale garantir o seu horário com antecedência pelo WhatsApp.</p>
+      <div class="hero-ctas">
+        <a class="btn dark" href="https://wa.me/5589981056473?text=Ol%C3%A1!%20Vi%20que%20a%20agenda%20de%20dezembro%20est%C3%A1%20aberta%20e%20quero%20garantir%20um%20hor%C3%A1rio." target="_blank" rel="noopener">Garantir meu horário</a>
+      </div>
+    </div>
+    <div class="agenda-card">
+      <h3>Como está a agenda</h3>
+      <ul>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke-width="1.5"><path d="M20 6L9 17l-5-5"/></svg>Dezembro aberto para avaliações e procedimentos</li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke-width="1.5"><path d="M20 6L9 17l-5-5"/></svg>Agenda reduzida até 15 de dezembro</li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke-width="1.5"><path d="M20 6L9 17l-5-5"/></svg>Agendamento direto pelo WhatsApp da clínica</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="sobre" style="padding-top:20px">
+  <div class="wrap sobre-grid">
+    <div class="sobre-visual">
+      <div class="sobre-photo"><img src="foto-beatriz.jpg" alt="Dra. Beatriz Freire na recepção da sua clínica em Novo Oriente do Piauí"></div>
+      <div class="sobre-panel">
+        <span><b>Clínica inaugurada em 2026</b><small>19 de julho de 2026</small></span>
+        <span style="text-align:right"><b>Novo Oriente do Piauí</b><small>R. Severino Antão, 135, Centro</small></span>
+      </div>
+    </div>
+    <div class="sobre-txt">
+      <span class="eyebrow">Sobre</span>
+      <h2>Prazer, Dra. Beatriz <em>Freire</em></h2>
+      <p>A Clínica Dra. Beatriz Freire nasceu em Novo Oriente do Piauí de um sonho construído passo a passo. Inaugurada em <b>19 de julho de 2026</b>, a clínica é conduzida pessoalmente pela <b>Dra. Beatriz de Moura Freire Machado</b>, sócia-administradora única, que atende cada paciente de forma direta e individual.</p>
+      <p>O trabalho dela une odontologia e harmonização orofacial com um princípio simples: <b>nenhum procedimento antes de uma avaliação cuidadosa</b>. É nessa conversa que nasce o plano de cada rosto.</p>
+      <p>Além de Novo Oriente do Piauí, a Dra. Beatriz também atende em <b>Teresina</b> e em <b>Valença do Piauí</b>, levando o mesmo cuidado personalizado para quem está nessas cidades.</p>
+      <div class="chips">
+        <span class="chip">Atendimento direto com ela</span>
+        <span class="chip">Clínica própria e nova</span>
+        <span class="chip">Plano individual</span>
+        <span class="chip">Três cidades de atendimento</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sec dif">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow">Diferenciais</span>
+      <h2>Por que cuidar do seu rosto <em>aqui</em></h2>
+    </div>
+    <div class="dif-grid">
+      <div class="dif-card">
+        <svg viewBox="0 0 24 24" fill="none" stroke-width="1.4"><circle cx="12" cy="8" r="4"/><path d="M4 21c1.5-3.6 4.5-5.4 8-5.4s6.5 1.8 8 5.4" stroke-linecap="round"/></svg>
+        <h3>Direto com ela</h3>
+        <p>Quem avalia o seu rosto e realiza o seu procedimento é a própria Dra. Beatriz, do início ao fim.</p>
+      </div>
+      <div class="dif-card">
+        <svg viewBox="0 0 24 24" fill="none" stroke-width="1.4"><path d="M3 21h18M5 21V7l7-4 7 4v14M9 21v-6h6v6"/></svg>
+        <h3>Clínica nova e própria</h3>
+        <p>Espaço inaugurado em 2026 em Novo Oriente do Piauí, pensado para receber você com conforto e calma.</p>
+      </div>
+      <div class="dif-card">
+        <svg viewBox="0 0 24 24" fill="none" stroke-width="1.4"><path d="M12 20s-7-4.6-9.3-9A5.4 5.4 0 0 1 12 6.2 5.4 5.4 0 0 1 21.3 11C19 15.4 12 20 12 20z"/></svg>
+        <h3>Plano individual</h3>
+        <p>Nada de pacote pronto. O seu plano nasce da sua avaliação, das suas proporções e do que você espera.</p>
+      </div>
+      <div class="dif-card">
+        <svg viewBox="0 0 24 24" fill="none" stroke-width="1.4"><path d="M12 21s-6.5-5.3-6.5-10.4A6.5 6.5 0 0 1 12 4a6.5 6.5 0 0 1 6.5 6.6C18.5 15.7 12 21 12 21z"/><circle cx="12" cy="10.6" r="2.3"/></svg>
+        <h3>Perto de você</h3>
+        <p>Atendimentos em Novo Oriente do Piauí, Teresina e Valença do Piauí, com o mesmo cuidado nas três cidades.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="como-funciona">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow">Como funciona</span>
+      <h2>Do primeiro olá ao <em>acompanhamento</em></h2>
+    </div>
+    <div class="passos-grid">
+      <div class="passo"><span class="n">1</span><h3>Chame no WhatsApp</h3><p>Você chama a clínica no WhatsApp e conta, em poucas palavras, o que gostaria de cuidar no seu rosto.</p></div>
+      <div class="passo"><span class="n">2</span><h3>Avaliação personalizada</h3><p>A Dra. Beatriz analisa as suas proporções e conversa com você sobre expectativas e possibilidades reais.</p></div>
+      <div class="passo"><span class="n">3</span><h3>Plano sob medida</h3><p>Você recebe um plano pensado para o seu rosto, com cada etapa explicada antes de qualquer decisão.</p></div>
+      <div class="passo"><span class="n">4</span><h3>Procedimento e retorno</h3><p>O procedimento é realizado por ela, com acompanhamento próximo no pós para você se sentir segura.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="sec faq" id="faq">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow">Dúvidas frequentes</span>
+      <h2>Perguntas de quem está <em>começando</em></h2>
+    </div>
+    <div class="faq-list">
+      <details>
+        <summary>Como é a primeira avaliação?</summary>
+        <p>Na primeira avaliação, a Dra. Beatriz conversa com você, analisa as proporções do seu rosto e explica, com calma, o que faz sentido para o seu caso. Só depois dessa conversa é que qualquer procedimento é indicado.</p>
+      </details>
+      <details>
+        <summary>Harmonização e botox ficam artificiais?</summary>
+        <p>A proposta da Dra. Beatriz é a naturalidade: realçar os seus traços sem mudar quem você é. Na avaliação, ela mostra o que é possível para o seu rosto e alinha a expectativa antes de qualquer aplicação.</p>
+      </details>
+      <details>
+        <summary>Quanto tempo dura o resultado?</summary>
+        <p>A duração varia de pessoa para pessoa e conforme o procedimento realizado. Na sua avaliação, a Dra. Beatriz explica o que esperar no seu caso, sem promessas fechadas.</p>
+      </details>
+      <details>
+        <summary>Quais são as formas de pagamento?</summary>
+        <p>As formas de pagamento e as condições são combinadas diretamente com a clínica no agendamento, de acordo com o seu plano de tratamento.</p>
+      </details>
+      <details>
+        <summary>Como faço para agendar?</summary>
+        <p>É só chamar no WhatsApp da clínica. A agenda de dezembro está aberta e, até 15 de dezembro, os horários são reduzidos, então o ideal é garantir o seu com antecedência.</p>
+      </details>
+    </div>
+  </div>
+</section>
+
+<section class="sec contato" id="contato">
+  <div class="wrap contato-grid">
+    <div class="contato-info">
+      <span class="eyebrow">Contato</span>
+      <h2>Vamos cuidar do seu <em>rosto</em>?</h2>
+      <p>Envie a sua mensagem pelo formulário ou chame direto no WhatsApp. Quem responde é a própria clínica.</p>
+      <div class="info-item">
+        <svg viewBox="0 0 24 24" fill="none" stroke-width="1.5"><path d="M12 21s-6.5-5.3-6.5-10.4A6.5 6.5 0 0 1 12 4a6.5 6.5 0 0 1 6.5 6.6C18.5 15.7 12 21 12 21z"/><circle cx="12" cy="10.6" r="2.3"/></svg>
+        <span><b>Endereço da clínica</b><span>R. Severino Antão, 135, Centro<br>Novo Oriente do Piauí/PI</span></span>
+      </div>
+      <div class="info-item">
+        <svg viewBox="0 0 24 24" fill="none" stroke-width="1.5"><path d="M22 16.9v3a2 2 0 0 1-2.2 2A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.13.96.36 1.9.7 2.8a2 2 0 0 1-.45 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.25a2 2 0 0 1 2.1-.45c.9.34 1.84.57 2.8.7A2 2 0 0 1 22 16.9z"/></svg>
+        <span><b>WhatsApp</b><span>(89) 98105-6473</span></span>
+      </div>
+      <div class="info-item">
+        <svg viewBox="0 0 24 24" fill="none" stroke-width="1.5"><rect x="2.5" y="2.5" width="19" height="19" rx="5.5"/><circle cx="12" cy="12" r="4.2"/><circle cx="17.6" cy="6.4" r="1.1" fill="currentColor"/></svg>
+        <span><b>Instagram</b><span>@clinicadrabeatrizfreire</span></span>
+      </div>
+      <div class="info-item">
+        <svg viewBox="0 0 24 24" fill="none" stroke-width="1.5"><path d="M12 21s-6.5-5.3-6.5-10.4A6.5 6.5 0 0 1 12 4a6.5 6.5 0 0 1 6.5 6.6C18.5 15.7 12 21 12 21z"/><circle cx="12" cy="10.6" r="2.3"/></svg>
+        <span><b>Também atende em</b><span>Teresina e Valença do Piauí</span></span>
+      </div>
+    </div>
+    <form id="formContato">
+      <h3>Peça a sua avaliação</h3>
+      <p>Preencha e envie: a mensagem chega pronta no WhatsApp da clínica.</p>
+      <label for="f-nome">Seu nome</label>
+      <input id="f-nome" name="nome" type="text" required placeholder="Como podemos te chamar?">
+      <label for="f-tel">Seu telefone</label>
+      <input id="f-tel" name="telefone" type="tel" placeholder="(89) 90000-0000">
+      <label for="f-assunto">Assunto</label>
+      <select id="f-assunto" name="assunto">
+        <option>Harmonização Orofacial</option>
+        <option>Botox</option>
+        <option>Avaliação facial personalizada</option>
+        <option>Acompanhamento pós-procedimento</option>
+        <option>Outro assunto</option>
+      </select>
+      <label for="f-msg">Mensagem</label>
+      <textarea id="f-msg" name="mensagem" placeholder="Conte o que você gostaria de cuidar no seu rosto"></textarea>
+      <button class="btn" type="submit">
+        <svg viewBox="0 0 24 24" fill="currentColor" style="width:19px;height:19px"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38a9.9 9.9 0 0 0 4.74 1.21h.01c5.46 0 9.9-4.45 9.9-9.91A9.86 9.86 0 0 0 12.04 2m0 18.13h-.01a8.2 8.2 0 0 1-4.19-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.2 8.2 0 0 1-1.26-4.38c0-4.54 3.7-8.24 8.25-8.24a8.2 8.2 0 0 1 8.24 8.25c0 4.54-3.7 8.23-8.24 8.23m4.52-6.16c-.25-.13-1.47-.72-1.69-.81-.22-.08-.37-.12-.53.13-.16.24-.62.8-.76.97-.14.16-.28.18-.53.06-.25-.13-1.05-.38-1.99-1.23-.74-.66-1.23-1.47-1.38-1.72-.14-.25-.01-.38.11-.51.11-.11.25-.29.37-.43.12-.15.16-.25.25-.41.08-.17.04-.31-.02-.43-.06-.13-.53-1.28-.74-1.69-.2-.48-.4-.42-.56-.43h-.48c-.17 0-.43.06-.66.31-.22.25-.86.85-.86 2.07 0 1.22.89 2.4 1.02 2.56.12.17 1.75 2.67 4.25 3.75.59.26 1.06.41 1.42.52.6.19 1.14.16 1.57.1.48-.07 1.47-.6 1.8-1.2.33-.6.33-1.12.23-1.22-.1-.11-.23-.17-.48-.29"/></svg>
+        Enviar pelo WhatsApp
+      </button>
+    </form>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap footer-in">
+    <span><b>Dra. Beatriz Freire</b> · Odontologia e Harmonização Orofacial</span>
+    <span>Novo Oriente do Piauí/PI · Teresina · Valença do Piauí</span>
+    <span>WhatsApp (89) 98105-6473</span>
+  </div>
+</footer>
+
+<a class="wa-float" href="https://wa.me/5589981056473?text=Ol%C3%A1!%20Quero%20agendar%20uma%20avalia%C3%A7%C3%A3o%20com%20a%20Dra.%20Beatriz%20Freire." target="_blank" rel="noopener" aria-label="Falar no WhatsApp">
+  <svg viewBox="0 0 24 24"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38a9.9 9.9 0 0 0 4.74 1.21h.01c5.46 0 9.9-4.45 9.9-9.91A9.86 9.86 0 0 0 12.04 2m0 18.13h-.01a8.2 8.2 0 0 1-4.19-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.2 8.2 0 0 1-1.26-4.38c0-4.54 3.7-8.24 8.25-8.24a8.2 8.2 0 0 1 8.24 8.25c0 4.54-3.7 8.23-8.24 8.23m4.52-6.16c-.25-.13-1.47-.72-1.69-.81-.22-.08-.37-.12-.53.13-.16.24-.62.8-.76.97-.14.16-.28.18-.53.06-.25-.13-1.05-.38-1.99-1.23-.74-.66-1.23-1.47-1.38-1.72-.14-.25-.01-.38.11-.51.11-.11.25-.29.37-.43.12-.15.16-.25.25-.41.08-.17.04-.31-.02-.43-.06-.13-.53-1.28-.74-1.69-.2-.48-.4-.42-.56-.43h-.48c-.17 0-.43.06-.66.31-.22.25-.86.85-.86 2.07 0 1.22.89 2.4 1.02 2.56.12.17 1.75 2.67 4.25 3.75.59.26 1.06.41 1.42.52.6.19 1.14.16 1.57.1.48-.07 1.47-.6 1.8-1.2.33-.6.33-1.12.23-1.22-.1-.11-.23-.17-.48-.29"/></svg>
+</a>
+
+<script>
+(function(){
+  var burger = document.getElementById('burger');
+  var menu = document.getElementById('mobileMenu');
+  burger.addEventListener('click', function(){
+    var open = menu.classList.toggle('show');
+    burger.classList.toggle('open', open);
+    burger.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  menu.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click', function(){
+      menu.classList.remove('show');
+      burger.classList.remove('open');
+      burger.setAttribute('aria-expanded','false');
+    });
+  });
+  document.getElementById('formContato').addEventListener('submit', function(e){
+    e.preventDefault();
+    var nome = document.getElementById('f-nome').value.trim();
+    var tel = document.getElementById('f-tel').value.trim();
+    var assunto = document.getElementById('f-assunto').value;
+    var msg = document.getElementById('f-msg').value.trim();
+    var linhas = ['Olá! Meu nome é ' + nome + '.'];
+    if(tel) linhas.push('Telefone: ' + tel);
+    linhas.push('Assunto: ' + assunto);
+    if(msg) linhas.push('Mensagem: ' + msg);
+    var url = 'https://wa.me/5589981056473?text=' + encodeURIComponent(linhas.join('\n'));
+    window.open(url, '_blank');
+  });
+})();
+</script>
+</body>
+</html>
